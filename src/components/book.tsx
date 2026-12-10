@@ -190,7 +190,7 @@ export function Book() {
               <p className="kicker">A grower's book of lettuce</p>
               <h1 className="mt-3 font-display text-5xl text-ink md:text-6xl">Lettuce</h1>
               <p className="mt-3 font-display text-xl">by Blue and the Awesome Dudes</p>
-              <p className="mt-1 text-sm">The Education Revolution Pocket Guide, Volume 20: Lettuce</p>
+              <p className="mt-1 text-sm">Blue and the Awesome Dudes Mini Field Guides, Volume 20: Lettuce</p>
               <p className="mt-5 max-w-md text-lg text-muted">
                 How to sow it, how long your zone will let you keep it, when to cut for the bowl, and how to bring the best plants back as seed.
               </p>
@@ -801,7 +801,7 @@ export function Book() {
             <p>Check your local county extension office for advice in your area.</p>
             <p>Never eat a wild plant you cannot identify for certain.</p>
             <p>Blue and the Awesome Dudes are not responsible for illness, injury, or crop loss.</p>
-            <p>Part of The Education Revolution pocket guide series.</p>
+            <p>Part of the Blue and the Awesome Dudes Mini Field Guides series.</p>
           </Chapter>
 
           <footer className="border-t border-line py-10 text-sm text-muted">

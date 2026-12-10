@@ -310,7 +310,7 @@ var Route$1 = createRootRoute({
 			{ title: APP_NAME },
 			{
 				name: "description",
-				content: "Lettuce, The Education Revolution Pocket Guide Volume 20, by Blue and the Awesome Dudes. A grower's book of lettuce: sowing, USDA zones, harvest, saving seed, and companion plants."
+				content: "Lettuce, Blue and the Awesome Dudes Mini Field Guides Volume 20, by Blue and the Awesome Dudes. A grower's book of lettuce: sowing, USDA zones, harvest, saving seed, and companion plants."
 			},
 			{
 				name: "theme-color",

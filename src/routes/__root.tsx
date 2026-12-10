@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const APP_NAME = "Volume 20: Lettuce (The Education Revolution)";
+const APP_NAME = "Volume 20: Lettuce (Blue and the Awesome Dudes Mini Field Guides)";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -14,7 +14,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Lettuce, The Education Revolution Pocket Guide Volume 20, by Blue and the Awesome Dudes. A grower's book of lettuce: sowing, USDA zones, harvest, saving seed, and companion plants.",
+          "Lettuce, Blue and the Awesome Dudes Mini Field Guides Volume 20, by Blue and the Awesome Dudes. A grower's book of lettuce: sowing, USDA zones, harvest, saving seed, and companion plants.",
       },
       { name: "theme-color", content: "#f7f3ea" },
     ],

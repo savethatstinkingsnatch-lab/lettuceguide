@@ -831,7 +831,7 @@ function Book() {
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 								className: "mt-1 text-sm",
-								children: "The Education Revolution Pocket Guide, Volume 20: Lettuce"
+								children: "Blue and the Awesome Dudes Mini Field Guides, Volume 20: Lettuce"
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 								className: "mt-5 max-w-md text-lg text-muted",
@@ -1635,7 +1635,7 @@ function Book() {
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Check your local county extension office for advice in your area." }),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Never eat a wild plant you cannot identify for certain." }),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Blue and the Awesome Dudes are not responsible for illness, injury, or crop loss." }),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Part of The Education Revolution pocket guide series." })
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Part of the Blue and the Awesome Dudes Mini Field Guides series." })
 						]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("footer", {
